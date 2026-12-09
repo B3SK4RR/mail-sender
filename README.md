@@ -45,3 +45,7 @@ Duplicate addresses receive one email. File rows take precedence over manually e
 | Compose | Recipients | Gmail delivery | Custom SMTP |
 | --- | --- | --- | --- |
 | ![Compose](screenshots/compose.png) | ![Recipients](screenshots/recipients.png) | ![Gmail](screenshots/gmail.png) | ![Custom SMTP](screenshots/custom-smtp.png) |
+
+## License
+
+Licensed under the [MIT License](LICENSE).
